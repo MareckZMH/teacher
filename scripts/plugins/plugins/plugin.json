@@ -1,0 +1,15 @@
+{
+  "name": "real-world-cases",
+  "version": "1.0.0",
+  "description": "Adds real-world case study question type",
+  "author": "teacher-skill",
+  "teacher_skill_version": "1.1.0",
+  "entry_point": "example_plugin.py",
+  "provides": {
+    "question_types": ["real_world_case"],
+    "scoring_models": [],
+    "report_formats": [],
+    "commands": ["case study"]
+  },
+  "repo_url": null
+}

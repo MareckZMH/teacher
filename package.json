@@ -1,0 +1,22 @@
+{
+  "name": "teacher-skill",
+  "version": "1.0.0",
+  "description": "Strict Socratic teacher for Gemini CLI",
+  "main": "index.js",
+  "scripts": {
+    "install-skill": "python3 scripts/install.py",
+    "render-diagrams": "mmdc -i input.mmd -o output.png"
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "teacher",
+    "socratic",
+    "learning"
+  ],
+  "author": "YOUR_GITHUB_USERNAME",
+  "license": "MIT",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^10.0.0"
+  }
+}
