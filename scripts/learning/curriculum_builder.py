@@ -12,11 +12,11 @@ from pathlib import Path
 # Standard module path handling for standalone operation
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from memory.memory import TEACHER_DIR, load_subject, save_subject, subject_exists
+from memory.memory import get_teacher_dir, load_subject, save_subject, subject_exists
 
 log = logging.getLogger(__name__)
 
-BOOKS_DIR = TEACHER_DIR / "books"
+BOOKS_DIR = get_teacher_dir() / "books"
 
 # Unit counts per level
 LEVEL_CONFIG = {

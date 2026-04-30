@@ -6,12 +6,12 @@ import json
 import uuid
 import logging
 from datetime import datetime
-from memory.memory import TEACHER_DIR, _slug, _write, _read
+from memory.memory import get_teacher_dir, _slug, _write, _read
 from core.socratic_engine import evaluate_attempt
 
 log = logging.getLogger(__name__)
 
-EXAMS_DIR = TEACHER_DIR / "exams"
+EXAMS_DIR = get_teacher_dir() / "exams"
 
 def create_exam(subject: str, scope: str = "unit",
                 unit_number: int | None = None,

@@ -6,11 +6,11 @@ import json
 import uuid
 import logging
 from datetime import datetime, timedelta
-from memory.memory import TEACHER_DIR, _slug, _write, _read
+from memory.memory import get_teacher_dir, _slug, _write, _read
 
 log = logging.getLogger(__name__)
 
-HOMEWORK_DIR = TEACHER_DIR / "homework"
+HOMEWORK_DIR = get_teacher_dir() / "homework"
 
 def ensure_homework_dir():
     HOMEWORK_DIR.mkdir(parents=True, exist_ok=True)

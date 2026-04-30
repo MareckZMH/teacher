@@ -15,11 +15,11 @@ import logging
 from datetime import datetime
 from pathlib import Path
 
-from memory.memory import TEACHER_DIR, ensure_dirs
+from memory.memory import get_teacher_dir, ensure_dirs
 
 log = logging.getLogger(__name__)
 
-STATE_FILE = TEACHER_DIR / "parenthesis_state.json"
+STATE_FILE = get_teacher_dir() / "parenthesis_state.json"
 
 _DEFAULT_STATE = {
     "active": False,
