@@ -14,7 +14,7 @@ import logging
 from datetime import datetime
 from pathlib import Path
 
-from memory.memory import load_subject, load_profile, TEACHER_DIR
+from memory.memory import load_subject, load_profile, get_teacher_dir
 from memory.session_manager import load_session, close_session, list_sessions
 from learning.mastery_model import get_mastery_summary, apply_decay
 from learning.progress_tracker import (get_weak_concepts, get_avoided_concepts,

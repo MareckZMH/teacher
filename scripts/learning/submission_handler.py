@@ -6,11 +6,11 @@ import json
 import uuid
 import logging
 from datetime import datetime
-from memory.memory import TEACHER_DIR, _slug, _write, _read
+from memory.memory import get_teacher_dir, _slug, _write, _read
 
 log = logging.getLogger(__name__)
 
-SUBMISSIONS_DIR = TEACHER_DIR / "submissions"
+SUBMISSIONS_DIR = get_teacher_dir() / "submissions"
 LOG_FILE = SUBMISSIONS_DIR / "log.json"
 AGENT_SUBMISSIONS_DIR = Path.home() / ".agent" / "teacher" / "submissions"
 LOCAL_SUBMISSIONS_DIR = Path("./.teacher/submissions")
