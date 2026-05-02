@@ -20,6 +20,8 @@ from users.user_manager import get_user_data_dir
 def get_teacher_dir() -> Path:
     return get_user_data_dir()
 
+TEACHER_DIR = get_teacher_dir()
+
 logging.basicConfig(level=logging.WARNING)
 log = logging.getLogger(__name__)
 

@@ -6,11 +6,11 @@ import json
 import uuid
 import logging
 from datetime import datetime
-from memory.memory import TEACHER_DIR, load_profile, save_profile, _slug, _write, _read
+from memory.memory import get_teacher_dir, load_profile, save_profile, _slug, _write, _read
 
 log = logging.getLogger(__name__)
 
-COURSES_DIR = TEACHER_DIR / "courses"
+COURSES_DIR = get_teacher_dir() / "courses"
 
 def ensure_courses_dir():
     COURSES_DIR.mkdir(parents=True, exist_ok=True)

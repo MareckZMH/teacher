@@ -88,6 +88,7 @@ def install(agent_name: str | None = None) -> None:
         TEACHER_DATA_DIR / "users",
         TEACHER_DATA_DIR / "users" / "default",
         TEACHER_DATA_DIR / "portfolio",
+        TEACHER_DATA_DIR / "projects",
         SESSIONS_DIR,
         Path.home() / ".agent" / "teacher" / "submissions"
     ]
@@ -123,7 +124,9 @@ def install(agent_name: str | None = None) -> None:
                 json.dump(default, f, indent=2, ensure_ascii=False)
 
     print(f"✅ Teacher skill setup complete in {TEACHER_DATA_DIR}")
-    print(f"📖 Start a session by saying: 'teach me [topic]'")
+    print("📁 Project mode folder:")
+    print(f"   {TEACHER_DATA_DIR / 'projects'}")
+    print(f"📖 Start a session by saying: 'teach mode' or 'project mode'")
 
 def update_skill() -> None:
     """Updates the skill files using git pull."""

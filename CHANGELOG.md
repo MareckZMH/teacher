@@ -1,5 +1,41 @@
 # Changelog
 
+## [1.2.0] — 2026-05-02
+
+### Added
+- Project mode: build-anchored learning ("project mode" trigger)
+- Two explicit triggers only: "teach mode" and "project mode"
+  (skill no longer activates on casual questions)
+- Project scaffolder: goal → honest scope assessment → phase plan
+- 4 project templates: portfolio, REST API, mobile app, data dashboard
+- Build-teach loop: decides teach/build/review/delegate per task
+- Boilerplate split: agent handles setup, user handles learning
+- Code reviewer: strict senior dev review with must-fix enforcement
+- Milestone tracker: visual progress map shown every session
+- Project memory: concept debt, decisions, user-wrote tracking
+- Project orchestrator: skills inventory + dynamic delegation
+- Project completion report: full HTML with charts and learning map
+- Post-project learning map: what to study next
+- Show-don't-tell mechanic: example shown then deleted, user writes
+- "What would break this?" after every feature
+- "I could explain this" test before advancing
+- Architecture decision recording
+- Rubber duck mode for stuck moments
+- Commit message writing and evaluation
+- Vision drift detection
+- Deploy enforcement (project isn't done until live)
+- Handoff readiness question for advanced users
+- Energy-aware session planning
+- Skills inventory via gemini skills list + path fallback
+- Brainstorm skill delegation when available
+- skill.json version bumped to 1.2.0
+
+### Changed
+- SKILL.md: two explicit triggers only (teach mode / project mode)
+- SKILL.md: ABSOLUTE RULES updated to include project mode rules
+- pedagogy_notes.md: project mode philosophy and rules added
+- install.py: projects/ directory created on install
+
 ## [1.1.0] — 2026-04-29
 
 ### Added

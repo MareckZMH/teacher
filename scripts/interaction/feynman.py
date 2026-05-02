@@ -15,14 +15,14 @@ import logging
 from datetime import datetime
 from pathlib import Path
 
-from memory.memory import TEACHER_DIR
+from memory.memory import get_teacher_dir
 from interaction.quiz_engine import get_feynman_scaffold
 from learning.mastery_model import calculate_score
 from learning.progress_tracker import record_attempt
 
 log = logging.getLogger(__name__)
 
-SESSIONS_DIR = TEACHER_DIR / "sessions"
+SESSIONS_DIR = get_teacher_dir() / "sessions"
 
 # Words that signal an example is being given
 EXAMPLE_SIGNALS = [
