@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from projects.project_memory import (load_project, save_project,
                                       record_user_wrote, record_agent_wrote,
