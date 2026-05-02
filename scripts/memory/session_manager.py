@@ -15,11 +15,11 @@ import logging
 from datetime import datetime
 from pathlib import Path
 
-from memory.memory import TEACHER_DIR, ensure_dirs, load_subject, save_subject
+from memory.memory import get_teacher_dir, ensure_dirs, load_subject, save_subject
 
 log = logging.getLogger(__name__)
 
-SESSIONS_DIR = TEACHER_DIR / "sessions"
+SESSIONS_DIR = get_teacher_dir() / "sessions"
 
 
 # ---------------------------------------------------------------------------

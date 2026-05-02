@@ -4,7 +4,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import json
 from datetime import datetime
-from memory.memory import TEACHER_DIR
+from memory.memory import get_teacher_dir
 from memory.session_manager import list_sessions, close_session
 from memory.parenthesis import get_state, close_parenthesis
 
@@ -12,7 +12,7 @@ def recover_sessions():
     """Finds unclosed sessions and closes them. Returns number recovered."""
     recovered = 0
     # Logic: Search sessions directory for files where closed_at is null
-    session_dir = TEACHER_DIR / "sessions"
+    session_dir = get_teacher_dir() / "sessions"
     if not session_dir.exists():
         return 0
     
